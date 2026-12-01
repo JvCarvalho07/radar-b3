@@ -37,6 +37,7 @@
    "BBDC4",
    "BRBI11",
    "CEAB3",
+   "CURY3",
    "CYRE3",
    "CYRE4",
    "DIRR3",
@@ -44,9 +45,9 @@
    "GGPS3",
    "LAVV3",
    "LIGT3",
-   "LOGG3",
    "LREN3",
    "MDNE3",
+   "PETR4",
    "PINE4",
    "PLPL3",
    "POMO3",
@@ -61,7 +62,6 @@
    "TRIS3",
    "TTEN3",
    "VIVA3",
-   "VLID3",
    "VULC3",
    "WIZC3"
   ],
@@ -117,6 +117,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-01T00:30:18-03:00"
+  "em": "2026-12-01T06:55:46-03:00"
  }
 }
