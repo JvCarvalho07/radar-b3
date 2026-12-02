@@ -5,6 +5,7 @@
    "BBDC3",
    "BBDC4",
    "BMGB4",
+   "CEAB3",
    "CLSC4",
    "CMIG4",
    "CYRE3",
@@ -33,9 +34,13 @@
    "WIZC3"
   ],
   "caiu_demais": [
+   "ALPA4",
    "AURA33",
+   "B3SA3",
+   "BBDC3",
    "BBDC4",
    "BRBI11",
+   "BRSR6",
    "CEAB3",
    "CURY3",
    "CYRE3",
@@ -45,6 +50,7 @@
    "GGPS3",
    "LAVV3",
    "LIGT3",
+   "LOGG3",
    "LREN3",
    "MDNE3",
    "PETR4",
@@ -55,7 +61,6 @@
    "RENT3",
    "RENT4",
    "RIAA3",
-   "SEER3",
    "TEND3",
    "TFCO4",
    "TGMA3",
@@ -117,6 +122,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-01T06:55:46-03:00"
+  "em": "2026-12-02T08:32:43-03:00"
  }
 }
