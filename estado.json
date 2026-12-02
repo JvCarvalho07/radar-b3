@@ -53,7 +53,6 @@
    "LOGG3",
    "LREN3",
    "MDNE3",
-   "PETR4",
    "PINE4",
    "PLPL3",
    "POMO3",
@@ -61,12 +60,14 @@
    "RENT3",
    "RENT4",
    "RIAA3",
+   "SEER3",
    "TEND3",
    "TFCO4",
    "TGMA3",
    "TRIS3",
    "TTEN3",
    "VIVA3",
+   "VLID3",
    "VULC3",
    "WIZC3"
   ],
@@ -122,6 +123,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-02T08:32:43-03:00"
+  "em": "2026-12-02T13:47:40-03:00"
  }
 }
