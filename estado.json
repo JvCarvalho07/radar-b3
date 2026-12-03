@@ -9,6 +9,7 @@
    "CLSC4",
    "CMIG4",
    "CYRE3",
+   "DIRR3",
    "INTB3",
    "ISAE4",
    "ITSA3",
@@ -21,6 +22,7 @@
    "PETR4",
    "PLPL3",
    "POMO3",
+   "POMO4",
    "PSSA3",
    "RECV3",
    "RENT3",
@@ -31,6 +33,7 @@
    "SHUL4",
    "TEND3",
    "UGPA3",
+   "VULC3",
    "WIZC3"
   ],
   "caiu_demais": [
@@ -55,11 +58,14 @@
    "LOGG3",
    "LREN3",
    "MDNE3",
+   "PETR3",
    "PETR4",
    "PINE4",
    "PLPL3",
    "POMO3",
    "POMO4",
+   "PRNR3",
+   "RECV3",
    "RENT3",
    "RENT4",
    "RIAA3",
@@ -71,13 +77,13 @@
    "TTEN3",
    "VIVA3",
    "VLID3",
+   "VTRU3",
    "VULC3",
    "WIZC3"
   ],
   "qualidade": [
    "ALPA4",
    "AURA33",
-   "BMEB4",
    "BPAC11",
    "CURY3",
    "ITUB3",
@@ -126,6 +132,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-02T17:52:59-03:00"
+  "em": "2026-12-03T12:33:13-03:00"
  }
 }
