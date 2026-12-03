@@ -65,6 +65,7 @@
    "POMO3",
    "POMO4",
    "PRNR3",
+   "RECV3",
    "RENT3",
    "RENT4",
    "RIAA3",
@@ -76,6 +77,7 @@
    "TTEN3",
    "VIVA3",
    "VLID3",
+   "VTRU3",
    "VULC3",
    "WIZC3"
   ],
@@ -130,6 +132,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-03T13:05:07-03:00"
+  "em": "2026-12-03T13:08:49-03:00"
  }
 }
