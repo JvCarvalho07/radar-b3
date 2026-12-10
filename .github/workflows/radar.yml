@@ -25,7 +25,7 @@ jobs:
     timeout-minutes: 15
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -88,7 +88,18 @@ jobs:
         with:
           path: publico
 
+      # Às vezes o GitHub ainda não "enxerga" o pacote do site que acabou de ser enviado e o deploy falha
+      # com "No artifacts named github-pages". Nesse caso, espera um pouco e tenta de novo uma vez.
       - id: deploy
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Esperar antes de tentar o deploy de novo
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # O agendamento do GitHub atrasa ou pula execuções. Durante o pregão, cada rodada chama a próxima;

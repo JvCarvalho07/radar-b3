@@ -310,3 +310,9 @@ node testes/carteira.test.js
 - Gráficos: o estilo das tabelas do app atingia a tabela interna da biblioteca de gráficos, e os meses
   apareciam cortados. A regra `.tv-lightweight-charts` no `estilo.css` isola os gráficos.
 - "Pede sua atenção": o código da ação não aparece mais repetido nos avisos de entrada e saída.
+
+## 12. Deploy do site com nova tentativa (10/12/2026)
+
+- Algumas rodadas (ex.: 01/12 e 10/12) falharam no `deploy-pages` com "No artifacts named github-pages",
+  logo depois de o pacote do site ser enviado: falha passageira do GitHub. A triagem e os alertas já
+  tinham rodado. Agora, se o primeiro deploy falhar, o `radar.yml` espera 30 s e tenta de novo uma vez.
