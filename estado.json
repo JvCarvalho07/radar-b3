@@ -7,7 +7,9 @@
    "BMGB4",
    "CEAB3",
    "CLSC4",
+   "CMIG3",
    "CMIG4",
+   "CPFE3",
    "DIRR3",
    "INTB3",
    "ISAE4",
@@ -24,19 +26,20 @@
    "PSSA3",
    "RECV3",
    "RENT3",
+   "RENT4",
    "SANB11",
    "SANB3",
    "SANB4",
    "SEER3",
    "SHUL4",
    "TEND3",
+   "TGMA3",
    "UGPA3",
    "VULC3",
    "WIZC3"
   ],
   "caiu_demais": [
    "ALPA4",
-   "ASAI3",
    "AXIA3",
    "B3SA3",
    "BBDC3",
@@ -62,7 +65,6 @@
    "PETR4",
    "PINE4",
    "PLPL3",
-   "PNVL3",
    "POMO3",
    "POMO4",
    "PRNR3",
@@ -134,6 +136,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-10T17:37:04-03:00"
+  "em": "2026-12-11T03:21:17-03:00"
  }
 }
