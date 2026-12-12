@@ -9,7 +9,6 @@
    "CLSC4",
    "CMIG3",
    "CMIG4",
-   "CPFE3",
    "DIRR3",
    "INTB3",
    "ISAE4",
@@ -26,14 +25,12 @@
    "PSSA3",
    "RECV3",
    "RENT3",
-   "RENT4",
    "SANB11",
    "SANB3",
    "SANB4",
    "SEER3",
    "SHUL4",
    "TEND3",
-   "TGMA3",
    "UGPA3",
    "VULC3",
    "WIZC3"
@@ -138,6 +135,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-11T07:54:21-03:00"
+  "em": "2026-12-12T03:19:42-03:00"
  }
 }
