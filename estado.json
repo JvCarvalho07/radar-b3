@@ -31,6 +31,7 @@
    "SEER3",
    "SHUL4",
    "TEND3",
+   "TGMA3",
    "UGPA3",
    "VULC3",
    "WIZC3"
@@ -38,6 +39,7 @@
   "caiu_demais": [
    "ALPA4",
    "ASAI3",
+   "AURA33",
    "B3SA3",
    "BBDC3",
    "BBDC4",
@@ -59,6 +61,7 @@
    "LOGG3",
    "LREN3",
    "MDNE3",
+   "MULT3",
    "PETR3",
    "PETR4",
    "PINE4",
@@ -77,7 +80,6 @@
    "TFCO4",
    "TGMA3",
    "TOTS3",
-   "TRIS3",
    "TTEN3",
    "VIVA3",
    "VLID3",
@@ -136,6 +138,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-12T08:02:10-03:00"
+  "em": "2026-12-15T07:31:04-03:00"
  }
 }
