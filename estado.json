@@ -9,7 +9,6 @@
    "CLSC4",
    "CMIG3",
    "CMIG4",
-   "DIRR3",
    "ISAE4",
    "JHSF3",
    "LAVV3",
@@ -37,7 +36,6 @@
   ],
   "caiu_demais": [
    "ALPA4",
-   "AURA33",
    "B3SA3",
    "BBDC3",
    "BBDC4",
@@ -71,7 +69,6 @@
    "RENT4",
    "RIAA3",
    "SANB11",
-   "SANB3",
    "SANB4",
    "SEER3",
    "SHUL4",
@@ -137,6 +134,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-16T18:29:50-03:00"
+  "em": "2026-12-17T15:11:38-03:00"
  }
 }
