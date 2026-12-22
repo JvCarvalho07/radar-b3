@@ -7,7 +7,6 @@
    "BMGB4",
    "CEAB3",
    "CLSC4",
-   "CMIG3",
    "CMIG4",
    "ISAE4",
    "JHSF3",
@@ -16,7 +15,6 @@
    "MDNE3",
    "PETR3",
    "PETR4",
-   "PINE4",
    "PLPL3",
    "POMO3",
    "POMO4",
@@ -58,7 +56,6 @@
    "LOGG3",
    "LREN3",
    "MDNE3",
-   "PETR3",
    "PETR4",
    "PINE4",
    "PLPL3",
@@ -135,6 +132,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-18T18:40:33-03:00"
+  "em": "2026-12-21T23:40:25-03:00"
  }
 }
