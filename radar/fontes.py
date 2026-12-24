@@ -8,6 +8,7 @@ bloqueios das fontes gratuitas quando o Radar roda a cada 5 minutos.
 import io
 import logging
 import pickle
+import time
 import warnings
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
@@ -87,8 +88,18 @@ def baixar_fundamentus() -> pd.DataFrame:
     em_cache = _ler_cache(arq)
     if em_cache is not None:
         return _sem_zeros_de_banco(em_cache)
-    resp = requests.get(URL_FUNDAMENTUS, headers=HEADERS, timeout=30)
-    resp.raise_for_status()
+    # O Fundamentus às vezes não responde a primeira conexão do dia (já aconteceu em 08/12 e 21/12).
+    # Tenta 3 vezes, com 20 s de espera, antes de desistir da rodada.
+    for tentativa in range(3):
+        try:
+            resp = requests.get(URL_FUNDAMENTUS, headers=HEADERS, timeout=30)
+            resp.raise_for_status()
+            break
+        except requests.RequestException as erro:
+            if tentativa == 2:
+                raise
+            log.warning("Fundamentus não respondeu (%s); tentando de novo em 20 s.", type(erro).__name__)
+            time.sleep(20)
     html = resp.content.decode("iso-8859-1")
     df = pd.read_html(io.StringIO(html), decimal=",", thousands=".")[0]
     if len(df.columns) != len(COLUNAS_FUNDAMENTUS):

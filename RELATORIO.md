@@ -316,3 +316,8 @@ node testes/carteira.test.js
 - Algumas rodadas (ex.: 01/12 e 10/12) falharam no `deploy-pages` com "No artifacts named github-pages",
   logo depois de o pacote do site ser enviado: falha passageira do GitHub. A triagem e os alertas já
   tinham rodado. Agora, se o primeiro deploy falhar, o `radar.yml` espera 30 s e tenta de novo uma vez.
+
+## 13. Novas tentativas no Fundamentus (24/12/2026)
+
+- Em 08/12 e 21/12 a rodada falhou porque a conexão com o Fundamentus deu timeout no primeiro download do
+  dia (sem cache). Agora `fontes.baixar_fundamentus` tenta 3 vezes, com 20 s de espera, antes de desistir.
