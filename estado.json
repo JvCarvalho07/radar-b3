@@ -33,7 +33,6 @@
   ],
   "caiu_demais": [
    "ALPA4",
-   "ASAI3",
    "AURA33",
    "B3SA3",
    "BBDC3",
@@ -51,13 +50,12 @@
    "GRND3",
    "IGTI11",
    "JHSF3",
+   "KEPL3",
    "LAVV3",
    "LIGT3",
    "LOGG3",
    "LREN3",
    "MDNE3",
-   "PETR3",
-   "PETR4",
    "PINE4",
    "PLPL3",
    "PNVL3",
@@ -133,6 +131,6 @@
   "inscricoes": 0,
   "enviadas": 0,
   "expiradas": 0,
-  "em": "2026-12-29T00:41:26-03:00"
+  "em": "2026-12-29T17:36:09-03:00"
  }
 }
